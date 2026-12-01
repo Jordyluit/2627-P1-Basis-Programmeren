@@ -10,6 +10,8 @@
   <body>
     <div class="menubalk">
   <header><h1> RedBullCarsWebshop</h1><img src="images/RedBullLogo.png" alt="Red Bull Logo" width="150"></header>
+
+ <a href="../formulier.php"> <button type="button">Winkelmandje</button></a>
+    
 </div>
-  </body>
-  </html>
+<main>
