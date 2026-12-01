@@ -24,7 +24,7 @@ foreach($producten as $product){
       <div class = 'productnaam'> naam: <?php echo $product['naam'];?></div>
       <div class = 'prijs'> prijs: <?php echo $product['prijs'];?></div>
       <img src=<?php echo $path . $product['afbeelding'];?> />
-      <a href="detail.php?id=<?php echo $product['naam'];?>" class="knop">details</a>
+      <a href="detail.php?id=<?php echo $product['id'];?>" class="knop">details</a>
 
 
    </div>

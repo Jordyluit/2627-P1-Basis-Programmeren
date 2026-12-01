@@ -14,10 +14,10 @@ print_r($id);
 print_r($product);
 ?>
 
-<!-- <h1><?php $product['id']?></h1> -->
-<!-- 
-<a href="formulier.php"></a>
+<h1><?php $product['id']?></h1>
+
+<a href="formulier.php"><button>Buy Now</button></a>
 <?php
 include "includes/footer.php";
 ?>
-<a href="index.php"><button>thuis</button></a> -->
+<a href="index.php"><button>thuis</button></a>

@@ -1,4 +1,10 @@
-<form class="formulier">
+<?php
+include "includes/header.php";
+include "includes/db.php";
+?>
+
+
+<form action = "bedankt.php" method= "post" class="formulier">
     <div class="veld">
     <label for="voornaam">Voornaam</label>
     <input type="text" id="voornaam" name="voornaam" placeholder="Bijvoorbeeld: Sanne" required>
@@ -19,3 +25,6 @@
 
 <input type="submit" value="Bestelling plaatsen" class="knop">
 </form>
+<?php
+include "includes/footer.php";
+?>
