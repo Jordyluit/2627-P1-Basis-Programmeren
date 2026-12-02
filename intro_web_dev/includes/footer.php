@@ -1,8 +1,7 @@
 </main>
 <div class = "footer">
-<ul>
-    <li>hallo</li>
-</ul>
+<a href="terms.php"><button>Terms and Services</button></a>
+
 </div>
 </body>
 <a href="index.php"><button>thuis</button></a>

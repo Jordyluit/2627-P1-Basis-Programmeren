@@ -20,4 +20,3 @@ print_r($product);
 <?php
 include "includes/footer.php";
 ?>
-<a href="index.php"><button>thuis</button></a>
