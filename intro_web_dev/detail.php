@@ -9,14 +9,22 @@ $id = $_GET['id'];
 $stmt = $pdo->prepare("SELECT * FROM producten WHERE id = ?");
 $stmt->execute([$id]);
 $product = $stmt->fetch();
-
-print_r($id);
-print_r($product);
 ?>
 
-<h1><?php $product['id']?></h1>
+<!-- <h1><?php $product['id']?></h1> -->
 
-<a href="formulier.php"><button>Buy Now</button></a>
-<?php
-include "includes/footer.php";
-?>
+<?php if ($product) { ?>
+    <div class="card">
+        <img src="images/<?php echo$product['afbeelding']; ?>" alt="<?php echo$product['naam']; ?>">
+        <div class="info">
+            <h2><?php echo $product['naam']; ?></h2>
+            <p class="prijs">&euro; <?php echo number_format($product['prijs'], 2, ',', '.'); ?></p>
+            <p><?php echo $product['omschrijving']; ?></p>
+            <a href="formulier.php?id=<?php echo $product['id']; ?>" class="knop">Bestellen</a>
+        </div>
+    </div>
+<?php } else { ?>
+    <p>Dit product bestaat niet.</p>
+<?php } ?>
+
+<?php include "includes/footer.php"; ?>
