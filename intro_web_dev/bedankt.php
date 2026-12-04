@@ -21,6 +21,11 @@ $product = $stmt->fetch();
 <?php else: ?>
     <p>Er is geen geldig product gevonden voor deze bestelling.</p>
 <?php endif; ?>
+<?php $totaal = $aantal * $product['prijs']; ?>
+<p>
+    Aantal: <?php echo htmlspecialchars($aantal); ?><br>
+    Totaal: &euro; <?php echo number_format($totaal, 2, ',', '.'); ?>
+</p>
 
 
 

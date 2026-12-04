@@ -2,7 +2,7 @@
 include "includes/header.php";
 include "includes/db.php";
 
-// Haal het product-ID uit de URL (?id=...)
+
 $id = $_GET['id'] ?? 0;
 
 $stmt = $pdo->prepare("SELECT * FROM producten WHERE id = ?");
@@ -30,10 +30,16 @@ $product = $stmt->fetch();
             <input type="email" id="email" name="email" required>
         </div>
 
+             <div class="veld">
+    <label for="aantal">Aantal</label>
+    <input type="number" id="aantal" name="aantal" min="1" max="10" value="1" required>
+      </div>
+
         <div class="veld">
             <input type="checkbox" id="voorwaarden" name="voorwaarden" required>
             <label for="voorwaarden">Ik ga akkoord met de voorwaarden</label>
         </div>
+
 
         <input type="submit" value="Bestelling plaatsen" class="knop">
     </form>

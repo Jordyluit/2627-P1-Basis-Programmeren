@@ -11,7 +11,7 @@ $stmt->execute([$id]);
 $product = $stmt->fetch();
 ?>
 
-<!-- <h1><?php $product['id']?></h1> -->
+<h1><?php $product['id']?></h1>
 
 <?php if ($product) { ?>
     <div class="card">
