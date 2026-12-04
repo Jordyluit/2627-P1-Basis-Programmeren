@@ -20,7 +20,7 @@ $product = $stmt->fetch();
             <h2><?php echo $product['naam']; ?></h2>
             <p class="prijs">&euro; <?php echo number_format($product['prijs'], 2, ',', '.'); ?></p>
             <p><?php echo $product['omschrijving']; ?></p>
-            <a href="formulier.php?id=<?php echo $product['id']; ?>" class="knop">Bestellen</a>
+            <a href="formulier.php?id=<?php echo $product['id']; ?>"><button>Bestellen</button></a>
         </div>
     </div>
 <?php } else { ?>

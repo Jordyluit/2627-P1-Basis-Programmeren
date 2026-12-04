@@ -12,7 +12,7 @@ $product = $stmt->fetch();
 
 <?php if ($product): ?>
     <form action="bedankt.php" method="post" class="formulier">
-        <!-- Hier geven we het ID door aan bedankt.php -->
+
         <input type="hidden" name="product_id" value="<?php echo $product['id']; ?>">
 
         <div class="veld">
