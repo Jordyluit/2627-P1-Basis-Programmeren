@@ -10,7 +10,10 @@ $stmt->execute([$id]);
 $product = $stmt->fetch();
 ?>
 
+
 <?php if ($product): ?>
+    <div class = 'productnaam'> naam: <?php echo $product['naam'];?></div>
+    <div class = 'prijs'> prijs: &euro; <?php echo $product['prijs'];?></div>
     <form action="bedankt.php" method="post" class="formulier">
 
         <input type="hidden" name="product_id" value="<?php echo $product['id']; ?>">

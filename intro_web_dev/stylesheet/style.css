@@ -1,7 +1,9 @@
+
 body{
 color: rgb(255, 255, 255);
 background-color:rgb(22, 43, 100);
 margin:0;
+font-family: cursive;
 }
 
 header{
@@ -24,11 +26,22 @@ main {
     top: 0;
     width: 100%;
 }
+
 .card{
+    animation: verschijnen;
     border-radius: 25px;
     padding: 10px;
     border-width: 650px;
-    
+    text-decoration: none;
+    animation: verschijnen 0.6s ease-out backwards;
+
+    }
+.card:hover {
+    transform:scale(1.05);
+    box-shadow:0 8px 16px 0 rgb(184, 45, 56) ;
+    transform: scale(1.1);
+    transform: rotate(2deg);
+    background-color: black;
 }
 
 .card img{
@@ -42,7 +55,9 @@ main {
     grid-template-columns: repeat(4, 1fr);
     /* align-items: flex-start; */
     grid-column-gap: 20px;
+  
 }
+
 
 .parent {
 display: grid;
@@ -80,3 +95,16 @@ grid-row-gap: 0px;
     border-radius: 4px;
     font-size: 16px;
 }
+.link {
+  color: rgb(184, 45, 56);
+  background-color: transparent;
+  /* text-decoration: none; */
+}
+
+
+@keyframes verschijnen {
+            from{opacity: 0;
+            transform: translateY(30px);}
+            to{opacity: 1;
+            transform: translateY(0);}
+            }
